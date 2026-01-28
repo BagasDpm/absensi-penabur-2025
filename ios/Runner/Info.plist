@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- ios/Runner/Info.plist -->
+<plist version="1.0">
+<dict>
+	<!-- ============================================ -->
+	<!-- BUNDLE CONFIGURATION -->
+	<!-- ============================================ -->
+	
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	
+	<key>CFBundleDisplayName</key>
+	<string>Absensi Penabur 2025</string>
+	
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	
+	<key>CFBundleName</key>
+	<string>absensi_penabur_2025</string>
+	
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	
+	<!-- ============================================ -->
+	<!-- DEVICE REQUIREMENTS -->
+	<!-- ============================================ -->
+	
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	
+	<!-- ============================================ -->
+	<!-- UI CONFIGURATION -->
+	<!-- ============================================ -->
+	
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+
+	<!-- ============================================ -->
+	<!-- PERMISSIONS DESCRIPTIONS -->
+	<!-- ============================================ -->
+
+	<!-- Location Permissions -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Aplikasi ini memerlukan akses lokasi untuk mencatat presensi karyawan berdasarkan lokasi kantor.</string>
+	
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Aplikasi ini memerlukan akses lokasi untuk mencatat presensi karyawan berdasarkan lokasi kantor.</string>
+	
+	<key>NSLocationAlwaysUsageDescription</key>
+	<string>Aplikasi ini memerlukan akses lokasi untuk mencatat presensi karyawan berdasarkan lokasi kantor.</string>
+	
+	<!-- Camera Permissions -->
+	<key>NSCameraUsageDescription</key>
+	<string>Aplikasi ini memerlukan akses kamera untuk mengambil foto verifikasi saat presensi dan scan QR code.</string>
+	
+	<!-- Photo Library Permissions -->
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Aplikasi ini memerlukan akses galeri foto untuk menyimpan foto verifikasi presensi.</string>
+	
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Aplikasi ini memerlukan akses untuk menyimpan foto verifikasi presensi ke galeri.</string>
+
+	<!-- ============================================ -->
+	<!-- GOOGLE SIGN-IN CONFIGURATION -->
+	<!-- ============================================ -->
+	
+	<!-- IMPORTANT: URL Scheme for Google Sign-In -->
+	<!-- This is REVERSED_CLIENT_ID from GoogleService-Info.plist -->
+	
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<!-- 
+				IMPORTANT: Replace this with your REVERSED_CLIENT_ID 
+				from GoogleService-Info.plist
+				
+				Format: com.googleusercontent.apps.YOUR_CLIENT_ID
+				Current: com.googleusercontent.apps.118985210887-enenjoah1e82o0vh0avhpc9j14cdpkug
+				-->
+				<string>com.googleusercontent.apps.118985210887-enenjoah1e82o0vh0avhpc9j14cdpkug</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>
